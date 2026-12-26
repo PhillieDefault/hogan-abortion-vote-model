@@ -1,0 +1,9 @@
+# the survey is not mine to share (see data/README.md)
+data/*.csv
+results/rerun/
+results/practice/
+.Rhistory
+.RData
+.Rproj.user
+Rplots.pdf
+.DS_Store
