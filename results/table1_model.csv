@@ -1,0 +1,10 @@
+predictor,coefficient,se,p_value
+Intercept,-3.257,0.419,<.001
+Abortion restrictiveness,0.397,0.147,.007
+Not very strong Democrat,1.146,0.423,.007
+Lean Democrat,1.318,0.479,.006
+Independent,2.244,0.435,<.001
+Lean Republican,4.630,0.686,<.001
+Not very strong Republican,3.829,0.593,<.001
+Strong Republican,4.023,0.504,<.001
+Female,-0.250,0.276,.366
